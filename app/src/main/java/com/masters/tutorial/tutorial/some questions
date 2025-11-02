@@ -1,0 +1,10 @@
+Why Android Studio?
+ 1.Android Studio is the official IDE for Android development. Main reasons to use it:
+ 2.Official support. Built and updated by Google with first-class Android features.
+ 3.Gradle integration. Built-in Gradle support for builds, flavors, and multi-module projects.
+ 4.UI editors. Visual Layout Editor and preview for XML layouts across device sizes.
+ 5.Emulator & device tools. Fast Android Emulator, ADB integration, device file explorer.
+ 6.Refactoring & code analysis. Advanced refactors, inspections, and suggestions tailored for Android.
+ 7.Profiler & debuggers. CPU / memory / network profilers and breakpoints with view hierarchy inspection.
+ 8.Templates & wizards. Generate Activities, Services, and app templates with best-practice structure.
+

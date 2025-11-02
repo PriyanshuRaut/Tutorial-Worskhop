@@ -1,0 +1,35 @@
+MyApp/
+├─ .idea/                       # IDE settings
+├─ app/
+│  ├─ build/                    # generated build outputs
+│  ├─ libs/                     # local .jar/.aar libs
+│  ├─ src/
+│  │  ├─ main/
+│  │  │  ├─ java/com/example/myapp/
+│  │  │  │  ├─ MainActivity.java
+│  │  │  │  └─ ...other classes
+│  │  │  ├─ res/
+│  │  │  │  ├─ layout/
+│  │  │  │  │  └─ activity_main.xml
+│  │  │  │  ├─ drawable/
+│  │  │  │  ├─ mipmap/
+│  │  │  │  ├─ values/
+│  │  │  │  │  ├─ strings.xml
+│  │  │  │  │  └─ styles.xml
+│  │  │  │  └─ menu/
+│  │  │  └─ AndroidManifest.xml
+│  │  └─ test/                  # unit tests (JVM)
+│  └─ build.gradle              # module-level Gradle
+├─ gradle/
+├─ build.gradle                 # project-level Gradle
+├─ settings.gradle
+└─ gradlew, gradlew.bat
+
+Important files and directories
+ 1.app/src/main/java/... — Java source files. Each package maps to folder structure.
+ 2.AndroidManifest.xml — app metadata: activities, permissions, minimum SDK, app components. Required.
+ 3.app/src/main/res/ — resources: layouts, images, strings, styles, menus. Resource IDs become accessible in R.
+ 4.app/build.gradle — module-level build script: dependencies, SDK versions, build types, product flavors.
+ 5.build.gradle (project) — config for all modules, Gradle plugins and repositories.
+ 6.gradle-wrapper (gradlew) — reproducible Gradle version for the project. Use ./gradlew to build.
+
